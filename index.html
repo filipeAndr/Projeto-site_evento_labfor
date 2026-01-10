@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1º Simpósio Ibero-Americano 2025</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:ital,wght@0,300;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="shortcut icon" type="image/x-icon" href="./assets/logos/Logo-icon.ico">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Fundo geral (Uma versão bem clara da intermediária para leitura)
+                        'brand-bg': '#F2EBE0',
+                        
+                        // Principal 1: Café Profundo (Textos, Footer, Títulos Fortes)
+                        'brand-dark': '#402725', 
+                        
+                        // Principal 2: Terracota Vibrante (Botões, Cards Sobrepostos, Links)
+                        'brand-terra': '#CC6F49', 
+                        
+                        // Destaque 1: Verde Musgo/Oliva (Detalhes, Ícones)
+                        'brand-green': '#5F7334', 
+                        
+                        // Destaque 2: Marrom Médio (Bordas sutis, textos secundários)
+                        'brand-brown': '#734E46',
+
+                        // Intermediária: Areia/Bege (Fundos de destaque, Faixas)
+                        'brand-sand': '#D9B991',
+                        
+                        // Mantendo o Dourado para pequenos detalhes (opcional)
+                        'brand-gold': '#D9B991', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-bg text-brand-dark antialiased">
+    
+    <div id="app"></div>
+
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
