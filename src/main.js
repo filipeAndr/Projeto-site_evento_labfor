@@ -24,4 +24,13 @@ function App() {
     `;
 }
 
+window.toggleMenu = function() {
+    const menu = document.getElementById('mobile-menu');
+    
+    // Se o menu existe, troca a classe 'hidden' (mostra ou esconde)
+    if (menu) {
+        menu.classList.toggle('hidden');
+    }
+}
+
 document.addEventListener('DOMContentLoaded', App);
