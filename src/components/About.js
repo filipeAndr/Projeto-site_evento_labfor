@@ -15,8 +15,8 @@ export function About() {
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-y-8 lg:gap-y-0 items-start">
                     
                     <div class="lg:col-start-5 lg:col-span-8 bg-brand-dark text-white rounded-lg shadow-2xl flex overflow-hidden min-h-[380px] relative z-0">
-                        <div class="p-8 md:p-12 flex-1 order-2 md:order-1">
-                            <p class="leading-loose text-white/95 text-sm md:text-base p-8 md:text-justify ">
+                        <div class="p-2 md:p-12 flex-1 order-2 md:order-1">
+                            <p class="leading-loose text-white/95 text-sm md:text-base p-8 text-justify ">
                                 O I Simpósio Ibero-Americano de Arqueologia, Bioantropologia e Patrimônio tem por objetivo reunir profissionais de altíssimo nível científico, técnico e acadêmico, de países da América-Latina e Península Ibérica para realizar discussões qualificadas e troca de experiências sobre a ação forense humanitária, salvaguarda, conservação e divulgação do patrimônio cultural, arqueológico e bioantropológico, compartilhando práticas exitosas. Um evento deste porte e qualidade pretende trazer ao estado de Mato Grosso do Sul uma oportunidade de intercâmbio acadêmico e técnico científico, entre estudantes, profissionais e entusiastas da área.
                             </p>
                         </div>
